@@ -1,0 +1,54 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Очаква те добра новина</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+
+    <div class="header">
+        <h1>OбУ "Христо Ботев"</h1>
+        <p>с. Долно Дряново</p>
+    </div>
+
+    <img src="images/logo1.png" class="logo">
+
+    <button class="ticket-btn">
+        Изтегли своето билетче 
+    </button>
+
+    <div class="message">
+        Очаква те добра новина 
+    </div>
+
+</div>
+<script>
+    // Списък с пожелания
+    const wishes = [
+        "Нека денят ти бъде пълен с усмивки!",
+        "Пожелавам ти много късмет!",
+        "Нека мечтите ти се сбъднат!",
+        "Приятни преживявания с билетчето!",
+        "Весело и незабравимо приключение!"
+    ];
+
+    // Взимаме бутона и div-а
+    const button = document.querySelector('.ticket-btn');
+    const messageDiv = document.querySelector('.message');
+
+    // Когато се кликне бутона
+    button.addEventListener('click', () => {
+        const randomWish = wishes[Math.floor(Math.random() * wishes.length)];
+        messageDiv.textContent = randomWish; // Показваме пожеланието в div-а
+        messageDiv.style.color = "#d6336c"; // Може да направиш текста по-цветен
+        messageDiv.style.fontWeight = "bold";
+        messageDiv.style.fontSize = "1.2em";
+    });
+    </script>
+
+
+</body>
+</html>

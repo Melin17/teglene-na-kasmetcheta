@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: url("images/bg.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+
+
+/* Горен зелен банер */
+.header {
+    background: linear-gradient(#3fa95b, #2f8f4b);
+    color: white;
+    padding: 20px 40px;
+    border-radius: 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.header h1 {
+    font-size: 32px;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+/* Лого */
+.logo {
+    width: 220px;
+    margin: 30px auto;
+    filter: drop-shadow(0 10px 20px rgba(0,0,0,0.3));
+}
+
+/* Бутон */
+.ticket-btn {
+    background: linear-gradient(#ffb347, #ff8c00);
+    border: none;
+    padding: 18px 40px;
+    font-size: 22px;
+    border-radius: 35px;
+    color: white;
+    cursor: pointer;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+.ticket-btn:hover {
+    transform: scale(1.05);
+}
+
+/* Долно съобщение */
+.message {
+    margin-top: 25px;
+    background: #f3e6c8;
+    padding: 18px 35px;
+    border-radius: 25px;
+    font-size: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+}
+
+
+
+/* ��������� ����� */
+.wish-box {
+    background: linear-gradient(135deg, #fff9e6, #ffe6cc);
+    padding: 25px 40px;
+    border-radius: 25px;
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    border: 3px solid #ffb347;
+    animation: popIn 0.5s ease-out;
+}
+
+@keyframes popIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.7);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.wish-box p {
+    margin: 0;
+}
